@@ -16,9 +16,9 @@
         <java.version>25</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>${java.version}</maven.compiler.release>
-        <paper.version>26.2.build.30-alpha</paper.version>
+        <paper.version>26.3.build.278-stable</paper.version>
         <vault.version>1.7.1</vault.version>
-        <placeholderapi.version>2.11.6</placeholderapi.version>
+        <placeholderapi.version>2.12.3</placeholderapi.version>
     </properties>
 
     <repositories>
@@ -32,7 +32,7 @@
         </repository>
         <repository>
             <id>placeholderapi</id>
-            <url>https://repo.extendedclip.com/releases/</url>
+            <url>https://repo.helpch.at/releases</url>
         </repository>
     </repositories>
 
@@ -63,7 +63,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
-                <version>3.14.0</version>
+                <version>3.16.0</version>
                 <configuration>
                     <release>${java.version}</release>
                 </configuration>
