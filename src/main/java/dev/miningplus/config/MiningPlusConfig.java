@@ -111,6 +111,8 @@ public final class MiningPlusConfig {
         config = plugin.getConfig();
         defaultConfig = loadBundledConfig();
         mergeExternalConfigFiles(config, defaultConfig);
+        // Events, journal, commissions and artifacts look groups up while loading, so load groups first.
+        materialGroups = loadMaterialGroups(config.getConfigurationSection("material-groups"));
         blockRewards = loadBlockRewards(config.getConfigurationSection("blocks"));
         milestones = loadMilestones(config.getConfigurationSection("rewards.milestones"));
         ranks = loadRanks(config.getConfigurationSection("ranks"));
@@ -126,7 +128,6 @@ public final class MiningPlusConfig {
         toolUpgrades = loadToolUpgrades();
         sellPrices = loadSellPrices(config.getConfigurationSection("sell.prices"));
         customSellPrices = loadCustomSellPrices(config.getConfigurationSection("sell.custom-prices"));
-        materialGroups = loadMaterialGroups(config.getConfigurationSection("material-groups"));
         journalChapters = loadJournalChapters(journalChaptersSection());
         commissions = loadCommissions(config.getConfigurationSection("commissions.definitions"));
         shopItems = loadShopItems(config.getConfigurationSection("shop.items"));

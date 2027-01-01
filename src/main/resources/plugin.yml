@@ -1,5 +1,5 @@
 name: MiningPlus
-version: 0.1.0
+version: 0.1.1
 main: dev.miningplus.MiningPlusPlugin
 api-version: '26.2'
 author: SQWARE / Conflict

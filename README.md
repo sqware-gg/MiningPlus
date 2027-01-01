@@ -172,7 +172,7 @@ miningplus.multiplier.<id>  - permission-based XP/money multipliers (see config)
 .\mvnw.cmd package
 ```
 
-The jar is written to `target/MiningPlus-0.1.0.jar`.
+The jar is written to `target/MiningPlus-0.1.1.jar`.
 
 ## Data Files
 
